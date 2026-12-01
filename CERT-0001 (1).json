@@ -1,0 +1,12 @@
+{
+    "certificate": {
+        "certificate_id": "CERT-0001",
+        "student_name": "Arya Kulkarni",
+        "degree": "M.Tech",
+        "course": "Data Science",
+        "year": 2026,
+        "marks": 88.0,
+        "issuer": "University A"
+    },
+    "certificate_hash": "00aae8f4d3edbbcad94b758f553e47e9b0b3aa9f8be987aeb962b5be3a1825fc"
+}
